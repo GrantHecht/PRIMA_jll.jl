@@ -1,0 +1,29 @@
+[[PRIMA]]
+arch = "aarch64"
+git-tree-sha1 = "7cde9d7d61f7c663b8385dd184df862db5d051d9"
+libgfortran_version = "5.0.0"
+os = "macos"
+
+    [[PRIMA.download]]
+    sha256 = "4367f01670db6b9eb2b7795e86d8f4a9fd12e1f60b996fb3eeffeaad73c0ba3e"
+    url = "https://github.com/local/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.aarch64-apple-darwin-libgfortran5.tar.gz"
+[[PRIMA]]
+arch = "x86_64"
+git-tree-sha1 = "745fc63c22aeca8116b0920026ff321c1d792103"
+libc = "glibc"
+libgfortran_version = "4.0.0"
+os = "linux"
+
+    [[PRIMA.download]]
+    sha256 = "dc25081f0f4ff28511d8da38564a0f9f7b63e9dfe14bd42a222c892a6e49435d"
+    url = "https://github.com/local/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.x86_64-linux-gnu-libgfortran4.tar.gz"
+[[PRIMA]]
+arch = "x86_64"
+git-tree-sha1 = "5366a239108e58f82f6f1641763148a7fa458b42"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[PRIMA.download]]
+    sha256 = "91cfaa1d76af62cd5e12037392f8d29066db991dc3316570214a372cd1f4a8c0"
+    url = "https://github.com/local/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.x86_64-linux-gnu-libgfortran5.tar.gz"
